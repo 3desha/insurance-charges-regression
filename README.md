@@ -36,7 +36,6 @@ Python, NumPy, pandas, scikit-learn, matplotlib, seaborn
 
 ## Возможные улучшения
 - Логарифмирование целевой переменной для снижения влияния выбросов
-- Признак взаимодействия `bmi * smoker`
 - Нелинейные модели (Random Forest, Gradient Boosting)
 
 ## Структура репозитория
